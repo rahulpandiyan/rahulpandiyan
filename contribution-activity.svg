@@ -28,11 +28,10 @@
 <text x="47" y="154.0" fill="#64748b" font-size="10" text-anchor="end" font-family="monospace">106</text>
 <line x1="58" y1="94.0" x2="832" y2="94.0" stroke="#334155" stroke-opacity="0.62" stroke-dasharray="3 6"/>
 <text x="47" y="97.0" fill="#64748b" font-size="10" text-anchor="end" font-family="monospace">211</text>
-<text x="58.0" y="233" fill="#94a3b8" font-size="9" font-family="sans-serif">Nov</text>
+<text x="58.0" y="233" fill="#94a3b8" font-size="9" font-family="sans-serif">Dec</text>
 <rect x="60.8" y="207.0" width="9.0" height="3.0" rx="4" fill="#080d16" opacity="0.8"/>
 <rect x="60.8" y="205.0" width="9.0" height="3.0" rx="4" fill="url(#activity-bar)"/>
 <path d="M61.8 208.0 v0.0" stroke="#ffffff" stroke-opacity="0.16" stroke-linecap="round"/>
-<text x="72.6" y="233" fill="#94a3b8" font-size="9" font-family="sans-serif">Dec</text>
 <rect x="75.4" y="207.0" width="9.0" height="3.0" rx="4" fill="#080d16" opacity="0.8"/>
 <rect x="75.4" y="205.0" width="9.0" height="3.0" rx="4" fill="url(#activity-bar)"/>
 <path d="M76.4 208.0 v0.0" stroke="#ffffff" stroke-opacity="0.16" stroke-linecap="round"/>
@@ -42,10 +41,10 @@
 <rect x="104.6" y="207.0" width="9.0" height="3.0" rx="4" fill="#080d16" opacity="0.8"/>
 <rect x="104.6" y="205.0" width="9.0" height="3.0" rx="4" fill="url(#activity-bar)"/>
 <path d="M105.6 208.0 v0.0" stroke="#ffffff" stroke-opacity="0.16" stroke-linecap="round"/>
+<text x="116.4" y="233" fill="#94a3b8" font-size="9" font-family="sans-serif">Jan</text>
 <rect x="119.2" y="207.0" width="9.0" height="3.0" rx="4" fill="#080d16" opacity="0.8"/>
 <rect x="119.2" y="205.0" width="9.0" height="3.0" rx="4" fill="url(#activity-bar)"/>
 <path d="M120.2 208.0 v0.0" stroke="#ffffff" stroke-opacity="0.16" stroke-linecap="round"/>
-<text x="131.0" y="233" fill="#94a3b8" font-size="9" font-family="sans-serif">Jan</text>
 <rect x="133.8" y="207.0" width="9.0" height="3.0" rx="4" fill="#080d16" opacity="0.8"/>
 <rect x="133.8" y="205.0" width="9.0" height="3.0" rx="4" fill="url(#activity-bar)"/>
 <path d="M134.8 208.0 v0.0" stroke="#ffffff" stroke-opacity="0.16" stroke-linecap="round"/>
@@ -55,10 +54,10 @@
 <rect x="163.0" y="207.0" width="9.0" height="3.0" rx="4" fill="#080d16" opacity="0.8"/>
 <rect x="163.0" y="205.0" width="9.0" height="3.0" rx="4" fill="url(#activity-bar)"/>
 <path d="M164.0 208.0 v0.0" stroke="#ffffff" stroke-opacity="0.16" stroke-linecap="round"/>
+<text x="174.8" y="233" fill="#94a3b8" font-size="9" font-family="sans-serif">Feb</text>
 <rect x="177.6" y="207.0" width="9.0" height="3.0" rx="4" fill="#080d16" opacity="0.8"/>
 <rect x="177.6" y="205.0" width="9.0" height="3.0" rx="4" fill="url(#activity-bar)"/>
 <path d="M178.6 208.0 v0.0" stroke="#ffffff" stroke-opacity="0.16" stroke-linecap="round"/>
-<text x="189.4" y="233" fill="#94a3b8" font-size="9" font-family="sans-serif">Feb</text>
 <rect x="192.2" y="207.0" width="9.0" height="3.0" rx="4" fill="#080d16" opacity="0.8"/>
 <rect x="192.2" y="205.0" width="9.0" height="3.0" rx="4" fill="url(#activity-bar)"/>
 <path d="M193.2 208.0 v0.0" stroke="#ffffff" stroke-opacity="0.16" stroke-linecap="round"/>
@@ -68,10 +67,10 @@
 <rect x="221.4" y="207.0" width="9.0" height="3.0" rx="4" fill="#080d16" opacity="0.8"/>
 <rect x="221.4" y="205.0" width="9.0" height="3.0" rx="4" fill="url(#activity-bar)"/>
 <path d="M222.4 208.0 v0.0" stroke="#ffffff" stroke-opacity="0.16" stroke-linecap="round"/>
+<text x="233.2" y="233" fill="#94a3b8" font-size="9" font-family="sans-serif">Mar</text>
 <rect x="236.0" y="207.0" width="9.0" height="3.0" rx="4" fill="#080d16" opacity="0.8"/>
 <rect x="236.0" y="205.0" width="9.0" height="3.0" rx="4" fill="url(#activity-bar)"/>
 <path d="M237.0 208.0 v0.0" stroke="#ffffff" stroke-opacity="0.16" stroke-linecap="round"/>
-<text x="247.8" y="233" fill="#94a3b8" font-size="9" font-family="sans-serif">Mar</text>
 <rect x="250.7" y="207.0" width="9.0" height="3.0" rx="4" fill="#080d16" opacity="0.8"/>
 <rect x="250.7" y="205.0" width="9.0" height="3.0" rx="4" fill="url(#activity-bar)"/>
 <path d="M251.7 208.0 v0.0" stroke="#ffffff" stroke-opacity="0.16" stroke-linecap="round"/>
@@ -84,10 +83,10 @@
 <rect x="294.5" y="207.0" width="9.0" height="3.0" rx="4" fill="#080d16" opacity="0.8"/>
 <rect x="294.5" y="205.0" width="9.0" height="3.0" rx="4" fill="url(#activity-bar)"/>
 <path d="M295.5 208.0 v0.0" stroke="#ffffff" stroke-opacity="0.16" stroke-linecap="round"/>
+<text x="306.3" y="233" fill="#94a3b8" font-size="9" font-family="sans-serif">Apr</text>
 <rect x="309.1" y="207.0" width="9.0" height="3.0" rx="4" fill="#080d16" opacity="0.8"/>
 <rect x="309.1" y="205.0" width="9.0" height="3.0" rx="4" fill="url(#activity-bar)"/>
 <path d="M310.1 208.0 v0.0" stroke="#ffffff" stroke-opacity="0.16" stroke-linecap="round"/>
-<text x="320.9" y="233" fill="#94a3b8" font-size="9" font-family="sans-serif">Apr</text>
 <rect x="323.7" y="207.0" width="9.0" height="3.0" rx="4" fill="#080d16" opacity="0.8"/>
 <rect x="323.7" y="205.0" width="9.0" height="3.0" rx="4" fill="url(#activity-bar)"/>
 <path d="M324.7 208.0 v0.0" stroke="#ffffff" stroke-opacity="0.16" stroke-linecap="round"/>
@@ -97,10 +96,10 @@
 <rect x="352.9" y="207.0" width="9.0" height="3.0" rx="4" fill="#080d16" opacity="0.8"/>
 <rect x="352.9" y="205.0" width="9.0" height="3.0" rx="4" fill="url(#activity-bar)"/>
 <path d="M353.9 208.0 v0.0" stroke="#ffffff" stroke-opacity="0.16" stroke-linecap="round"/>
+<text x="364.7" y="233" fill="#94a3b8" font-size="9" font-family="sans-serif">May</text>
 <rect x="367.5" y="207.0" width="9.0" height="3.0" rx="4" fill="#080d16" opacity="0.8"/>
 <rect x="367.5" y="205.0" width="9.0" height="3.0" rx="4" fill="url(#activity-bar)"/>
 <path d="M368.5 208.0 v0.0" stroke="#ffffff" stroke-opacity="0.16" stroke-linecap="round"/>
-<text x="379.3" y="233" fill="#94a3b8" font-size="9" font-family="sans-serif">May</text>
 <rect x="382.1" y="207.0" width="9.0" height="3.0" rx="4" fill="#080d16" opacity="0.8"/>
 <rect x="382.1" y="205.0" width="9.0" height="3.0" rx="4" fill="url(#activity-bar)"/>
 <path d="M383.1 208.0 v0.0" stroke="#ffffff" stroke-opacity="0.16" stroke-linecap="round"/>
@@ -113,93 +112,94 @@
 <rect x="425.9" y="207.0" width="9.0" height="3.0" rx="4" fill="#080d16" opacity="0.8"/>
 <rect x="425.9" y="205.0" width="9.0" height="3.0" rx="4" fill="url(#activity-bar)"/>
 <path d="M426.9 208.0 v0.0" stroke="#ffffff" stroke-opacity="0.16" stroke-linecap="round"/>
+<text x="437.7" y="233" fill="#94a3b8" font-size="9" font-family="sans-serif">Jun</text>
 <rect x="440.5" y="207.0" width="9.0" height="3.0" rx="4" fill="#080d16" opacity="0.8"/>
 <rect x="440.5" y="205.0" width="9.0" height="3.0" rx="4" fill="url(#activity-bar)"/>
 <path d="M441.5 208.0 v0.0" stroke="#ffffff" stroke-opacity="0.16" stroke-linecap="round"/>
-<text x="452.3" y="233" fill="#94a3b8" font-size="9" font-family="sans-serif">Jun</text>
 <rect x="455.1" y="207.0" width="9.0" height="3.0" rx="4" fill="#080d16" opacity="0.8"/>
 <rect x="455.1" y="205.0" width="9.0" height="3.0" rx="4" fill="url(#activity-bar)"/>
 <path d="M456.1 208.0 v0.0" stroke="#ffffff" stroke-opacity="0.16" stroke-linecap="round"/>
 <rect x="469.7" y="207.0" width="9.0" height="3.0" rx="4" fill="#080d16" opacity="0.8"/>
 <rect x="469.7" y="205.0" width="9.0" height="3.0" rx="4" fill="url(#activity-bar)"/>
 <path d="M470.7 208.0 v0.0" stroke="#ffffff" stroke-opacity="0.16" stroke-linecap="round"/>
-<rect x="484.3" y="207.0" width="9.0" height="3.0" rx="4" fill="#080d16" opacity="0.8"/>
-<rect x="484.3" y="205.0" width="9.0" height="3.0" rx="4" fill="url(#activity-bar)"/>
-<path d="M485.3 208.0 v0.0" stroke="#ffffff" stroke-opacity="0.16" stroke-linecap="round"/>
-<rect x="498.9" y="204.6" width="9.0" height="5.4" rx="4" fill="#080d16" opacity="0.8"/>
-<rect x="498.9" y="202.6" width="9.0" height="5.4" rx="4" fill="url(#activity-bar)"/>
-<path d="M499.9 205.6 v0.0" stroke="#ffffff" stroke-opacity="0.16" stroke-linecap="round"/>
-<text x="510.7" y="233" fill="#94a3b8" font-size="9" font-family="sans-serif">Jul</text>
-<rect x="513.5" y="207.0" width="9.0" height="3.0" rx="4" fill="#080d16" opacity="0.8"/>
-<rect x="513.5" y="205.0" width="9.0" height="3.0" rx="4" fill="url(#activity-bar)"/>
-<path d="M514.5 208.0 v0.0" stroke="#ffffff" stroke-opacity="0.16" stroke-linecap="round"/>
-<rect x="528.1" y="203.5" width="9.0" height="6.5" rx="4" fill="#080d16" opacity="0.8"/>
-<rect x="528.1" y="201.5" width="9.0" height="6.5" rx="4" fill="url(#activity-bar)"/>
-<path d="M529.1 204.5 v0.5" stroke="#ffffff" stroke-opacity="0.16" stroke-linecap="round"/>
-<rect x="542.7" y="206.8" width="9.0" height="3.2" rx="4" fill="#080d16" opacity="0.8"/>
-<rect x="542.7" y="204.8" width="9.0" height="3.2" rx="4" fill="url(#activity-bar)"/>
-<path d="M543.7 207.8 v0.0" stroke="#ffffff" stroke-opacity="0.16" stroke-linecap="round"/>
+<rect x="484.3" y="204.6" width="9.0" height="5.4" rx="4" fill="#080d16" opacity="0.8"/>
+<rect x="484.3" y="202.6" width="9.0" height="5.4" rx="4" fill="url(#activity-bar)"/>
+<path d="M485.3 205.6 v0.0" stroke="#ffffff" stroke-opacity="0.16" stroke-linecap="round"/>
+<text x="496.1" y="233" fill="#94a3b8" font-size="9" font-family="sans-serif">Jul</text>
+<rect x="498.9" y="207.0" width="9.0" height="3.0" rx="4" fill="#080d16" opacity="0.8"/>
+<rect x="498.9" y="205.0" width="9.0" height="3.0" rx="4" fill="url(#activity-bar)"/>
+<path d="M499.9 208.0 v0.0" stroke="#ffffff" stroke-opacity="0.16" stroke-linecap="round"/>
+<rect x="513.5" y="203.5" width="9.0" height="6.5" rx="4" fill="#080d16" opacity="0.8"/>
+<rect x="513.5" y="201.5" width="9.0" height="6.5" rx="4" fill="url(#activity-bar)"/>
+<path d="M514.5 204.5 v0.5" stroke="#ffffff" stroke-opacity="0.16" stroke-linecap="round"/>
+<rect x="528.1" y="206.8" width="9.0" height="3.2" rx="4" fill="#080d16" opacity="0.8"/>
+<rect x="528.1" y="204.8" width="9.0" height="3.2" rx="4" fill="url(#activity-bar)"/>
+<path d="M529.1 207.8 v0.0" stroke="#ffffff" stroke-opacity="0.16" stroke-linecap="round"/>
+<rect x="542.7" y="207.0" width="9.0" height="3.0" rx="4" fill="#080d16" opacity="0.8"/>
+<rect x="542.7" y="205.0" width="9.0" height="3.0" rx="4" fill="url(#activity-bar)"/>
+<path d="M543.7 208.0 v0.0" stroke="#ffffff" stroke-opacity="0.16" stroke-linecap="round"/>
+<text x="554.5" y="233" fill="#94a3b8" font-size="9" font-family="sans-serif">Aug</text>
 <rect x="557.3" y="207.0" width="9.0" height="3.0" rx="4" fill="#080d16" opacity="0.8"/>
 <rect x="557.3" y="205.0" width="9.0" height="3.0" rx="4" fill="url(#activity-bar)"/>
 <path d="M558.3 208.0 v0.0" stroke="#ffffff" stroke-opacity="0.16" stroke-linecap="round"/>
-<text x="569.1" y="233" fill="#94a3b8" font-size="9" font-family="sans-serif">Aug</text>
-<rect x="571.9" y="207.0" width="9.0" height="3.0" rx="4" fill="#080d16" opacity="0.8"/>
-<rect x="571.9" y="205.0" width="9.0" height="3.0" rx="4" fill="url(#activity-bar)"/>
-<path d="M572.9 208.0 v0.0" stroke="#ffffff" stroke-opacity="0.16" stroke-linecap="round"/>
-<rect x="586.5" y="175.4" width="9.0" height="34.6" rx="4" fill="#080d16" opacity="0.8"/>
-<rect x="586.5" y="173.4" width="9.0" height="34.6" rx="4" fill="url(#activity-bar)"/>
-<path d="M587.5 176.4 v28.6" stroke="#ffffff" stroke-opacity="0.16" stroke-linecap="round"/>
-<rect x="601.1" y="190.5" width="9.0" height="19.5" rx="4" fill="#080d16" opacity="0.8"/>
-<rect x="601.1" y="188.5" width="9.0" height="19.5" rx="4" fill="url(#activity-bar)"/>
-<path d="M602.1 191.5 v13.5" stroke="#ffffff" stroke-opacity="0.16" stroke-linecap="round"/>
-<rect x="615.7" y="187.3" width="9.0" height="22.7" rx="4" fill="#080d16" opacity="0.8"/>
-<rect x="615.7" y="185.3" width="9.0" height="22.7" rx="4" fill="url(#activity-bar)"/>
-<path d="M616.7 188.3 v16.7" stroke="#ffffff" stroke-opacity="0.16" stroke-linecap="round"/>
-<rect x="630.3" y="158.1" width="9.0" height="51.9" rx="4" fill="#080d16" opacity="0.8"/>
-<rect x="630.3" y="156.1" width="9.0" height="51.9" rx="4" fill="url(#activity-bar)"/>
-<path d="M631.3 159.1 v45.9" stroke="#ffffff" stroke-opacity="0.16" stroke-linecap="round"/>
-<text x="642.2" y="233" fill="#94a3b8" font-size="9" font-family="sans-serif">Sep</text>
-<rect x="645.0" y="170.0" width="9.0" height="40.0" rx="4" fill="#080d16" opacity="0.8"/>
-<rect x="645.0" y="168.0" width="9.0" height="40.0" rx="4" fill="url(#activity-bar)"/>
-<path d="M646.0 171.0 v34.0" stroke="#ffffff" stroke-opacity="0.16" stroke-linecap="round"/>
-<rect x="659.6" y="190.5" width="9.0" height="19.5" rx="4" fill="#080d16" opacity="0.8"/>
-<rect x="659.6" y="188.5" width="9.0" height="19.5" rx="4" fill="url(#activity-bar)"/>
-<path d="M660.6 191.5 v13.5" stroke="#ffffff" stroke-opacity="0.16" stroke-linecap="round"/>
-<rect x="674.2" y="188.4" width="9.0" height="21.6" rx="4" fill="#080d16" opacity="0.8"/>
-<rect x="674.2" y="186.4" width="9.0" height="21.6" rx="4" fill="url(#activity-bar)"/>
-<path d="M675.2 189.4 v15.6" stroke="#ffffff" stroke-opacity="0.16" stroke-linecap="round"/>
-<rect x="688.8" y="203.5" width="9.0" height="6.5" rx="4" fill="#080d16" opacity="0.8"/>
-<rect x="688.8" y="201.5" width="9.0" height="6.5" rx="4" fill="url(#activity-bar)"/>
-<path d="M689.8 204.5 v0.5" stroke="#ffffff" stroke-opacity="0.16" stroke-linecap="round"/>
-<text x="700.6" y="233" fill="#94a3b8" font-size="9" font-family="sans-serif">Oct</text>
-<rect x="703.4" y="193.8" width="9.0" height="16.2" rx="4" fill="#080d16" opacity="0.8"/>
-<rect x="703.4" y="191.8" width="9.0" height="16.2" rx="4" fill="url(#activity-bar)"/>
-<path d="M704.4 194.8 v10.2" stroke="#ffffff" stroke-opacity="0.16" stroke-linecap="round"/>
-<rect x="718.0" y="170.0" width="9.0" height="40.0" rx="4" fill="#080d16" opacity="0.8"/>
-<rect x="718.0" y="168.0" width="9.0" height="40.0" rx="4" fill="url(#activity-bar)"/>
-<path d="M719.0 171.0 v34.0" stroke="#ffffff" stroke-opacity="0.16" stroke-linecap="round"/>
-<rect x="732.6" y="183.0" width="9.0" height="27.0" rx="4" fill="#080d16" opacity="0.8"/>
-<rect x="732.6" y="181.0" width="9.0" height="27.0" rx="4" fill="url(#activity-bar)"/>
-<path d="M733.6 184.0 v21.0" stroke="#ffffff" stroke-opacity="0.16" stroke-linecap="round"/>
-<rect x="747.2" y="191.6" width="9.0" height="18.4" rx="4" fill="#080d16" opacity="0.8"/>
-<rect x="747.2" y="189.6" width="9.0" height="18.4" rx="4" fill="url(#activity-bar)"/>
-<path d="M748.2 192.6 v12.4" stroke="#ffffff" stroke-opacity="0.16" stroke-linecap="round"/>
-<text x="759.0" y="233" fill="#94a3b8" font-size="9" font-family="sans-serif">Nov</text>
-<rect x="761.8" y="96.0" width="9.0" height="114.0" rx="4" fill="#080d16" opacity="0.8"/>
-<rect x="761.8" y="94.0" width="9.0" height="114.0" rx="4" fill="url(#activity-bar)"/>
-<path d="M762.8 97.0 v108.0" stroke="#ffffff" stroke-opacity="0.16" stroke-linecap="round"/>
-<rect x="776.4" y="97.6" width="9.0" height="112.4" rx="4" fill="#080d16" opacity="0.8"/>
-<rect x="776.4" y="95.6" width="9.0" height="112.4" rx="4" fill="url(#activity-bar)"/>
-<path d="M777.4 98.6 v106.4" stroke="#ffffff" stroke-opacity="0.16" stroke-linecap="round"/>
-<rect x="791.0" y="207.0" width="9.0" height="3.0" rx="4" fill="#080d16" opacity="0.8"/>
-<rect x="791.0" y="205.0" width="9.0" height="3.0" rx="4" fill="url(#activity-bar)"/>
-<path d="M792.0 208.0 v0.0" stroke="#ffffff" stroke-opacity="0.16" stroke-linecap="round"/>
-<rect x="805.6" y="201.9" width="9.0" height="8.1" rx="4" fill="#080d16" opacity="0.8"/>
-<rect x="805.6" y="199.9" width="9.0" height="8.1" rx="4" fill="url(#activity-bar)"/>
-<path d="M806.6 202.9 v2.1" stroke="#ffffff" stroke-opacity="0.16" stroke-linecap="round"/>
-<rect x="820.2" y="156.5" width="9.0" height="53.5" rx="4" fill="#080d16" opacity="0.8"/>
-<rect x="820.2" y="154.5" width="9.0" height="53.5" rx="4" fill="url(#activity-bar)"/>
-<path d="M821.2 157.5 v47.5" stroke="#ffffff" stroke-opacity="0.16" stroke-linecap="round"/>
+<rect x="571.9" y="175.4" width="9.0" height="34.6" rx="4" fill="#080d16" opacity="0.8"/>
+<rect x="571.9" y="173.4" width="9.0" height="34.6" rx="4" fill="url(#activity-bar)"/>
+<path d="M572.9 176.4 v28.6" stroke="#ffffff" stroke-opacity="0.16" stroke-linecap="round"/>
+<rect x="586.5" y="190.5" width="9.0" height="19.5" rx="4" fill="#080d16" opacity="0.8"/>
+<rect x="586.5" y="188.5" width="9.0" height="19.5" rx="4" fill="url(#activity-bar)"/>
+<path d="M587.5 191.5 v13.5" stroke="#ffffff" stroke-opacity="0.16" stroke-linecap="round"/>
+<rect x="601.1" y="187.3" width="9.0" height="22.7" rx="4" fill="#080d16" opacity="0.8"/>
+<rect x="601.1" y="185.3" width="9.0" height="22.7" rx="4" fill="url(#activity-bar)"/>
+<path d="M602.1 188.3 v16.7" stroke="#ffffff" stroke-opacity="0.16" stroke-linecap="round"/>
+<rect x="615.7" y="158.1" width="9.0" height="51.9" rx="4" fill="#080d16" opacity="0.8"/>
+<rect x="615.7" y="156.1" width="9.0" height="51.9" rx="4" fill="url(#activity-bar)"/>
+<path d="M616.7 159.1 v45.9" stroke="#ffffff" stroke-opacity="0.16" stroke-linecap="round"/>
+<text x="627.5" y="233" fill="#94a3b8" font-size="9" font-family="sans-serif">Sep</text>
+<rect x="630.3" y="170.0" width="9.0" height="40.0" rx="4" fill="#080d16" opacity="0.8"/>
+<rect x="630.3" y="168.0" width="9.0" height="40.0" rx="4" fill="url(#activity-bar)"/>
+<path d="M631.3 171.0 v34.0" stroke="#ffffff" stroke-opacity="0.16" stroke-linecap="round"/>
+<rect x="645.0" y="190.5" width="9.0" height="19.5" rx="4" fill="#080d16" opacity="0.8"/>
+<rect x="645.0" y="188.5" width="9.0" height="19.5" rx="4" fill="url(#activity-bar)"/>
+<path d="M646.0 191.5 v13.5" stroke="#ffffff" stroke-opacity="0.16" stroke-linecap="round"/>
+<rect x="659.6" y="188.4" width="9.0" height="21.6" rx="4" fill="#080d16" opacity="0.8"/>
+<rect x="659.6" y="186.4" width="9.0" height="21.6" rx="4" fill="url(#activity-bar)"/>
+<path d="M660.6 189.4 v15.6" stroke="#ffffff" stroke-opacity="0.16" stroke-linecap="round"/>
+<rect x="674.2" y="203.5" width="9.0" height="6.5" rx="4" fill="#080d16" opacity="0.8"/>
+<rect x="674.2" y="201.5" width="9.0" height="6.5" rx="4" fill="url(#activity-bar)"/>
+<path d="M675.2 204.5 v0.5" stroke="#ffffff" stroke-opacity="0.16" stroke-linecap="round"/>
+<text x="686.0" y="233" fill="#94a3b8" font-size="9" font-family="sans-serif">Oct</text>
+<rect x="688.8" y="193.8" width="9.0" height="16.2" rx="4" fill="#080d16" opacity="0.8"/>
+<rect x="688.8" y="191.8" width="9.0" height="16.2" rx="4" fill="url(#activity-bar)"/>
+<path d="M689.8 194.8 v10.2" stroke="#ffffff" stroke-opacity="0.16" stroke-linecap="round"/>
+<rect x="703.4" y="170.0" width="9.0" height="40.0" rx="4" fill="#080d16" opacity="0.8"/>
+<rect x="703.4" y="168.0" width="9.0" height="40.0" rx="4" fill="url(#activity-bar)"/>
+<path d="M704.4 171.0 v34.0" stroke="#ffffff" stroke-opacity="0.16" stroke-linecap="round"/>
+<rect x="718.0" y="183.0" width="9.0" height="27.0" rx="4" fill="#080d16" opacity="0.8"/>
+<rect x="718.0" y="181.0" width="9.0" height="27.0" rx="4" fill="url(#activity-bar)"/>
+<path d="M719.0 184.0 v21.0" stroke="#ffffff" stroke-opacity="0.16" stroke-linecap="round"/>
+<rect x="732.6" y="191.6" width="9.0" height="18.4" rx="4" fill="#080d16" opacity="0.8"/>
+<rect x="732.6" y="189.6" width="9.0" height="18.4" rx="4" fill="url(#activity-bar)"/>
+<path d="M733.6 192.6 v12.4" stroke="#ffffff" stroke-opacity="0.16" stroke-linecap="round"/>
+<text x="744.4" y="233" fill="#94a3b8" font-size="9" font-family="sans-serif">Nov</text>
+<rect x="747.2" y="96.0" width="9.0" height="114.0" rx="4" fill="#080d16" opacity="0.8"/>
+<rect x="747.2" y="94.0" width="9.0" height="114.0" rx="4" fill="url(#activity-bar)"/>
+<path d="M748.2 97.0 v108.0" stroke="#ffffff" stroke-opacity="0.16" stroke-linecap="round"/>
+<rect x="761.8" y="97.6" width="9.0" height="112.4" rx="4" fill="#080d16" opacity="0.8"/>
+<rect x="761.8" y="95.6" width="9.0" height="112.4" rx="4" fill="url(#activity-bar)"/>
+<path d="M762.8 98.6 v106.4" stroke="#ffffff" stroke-opacity="0.16" stroke-linecap="round"/>
+<rect x="776.4" y="207.0" width="9.0" height="3.0" rx="4" fill="#080d16" opacity="0.8"/>
+<rect x="776.4" y="205.0" width="9.0" height="3.0" rx="4" fill="url(#activity-bar)"/>
+<path d="M777.4 208.0 v0.0" stroke="#ffffff" stroke-opacity="0.16" stroke-linecap="round"/>
+<rect x="791.0" y="201.9" width="9.0" height="8.1" rx="4" fill="#080d16" opacity="0.8"/>
+<rect x="791.0" y="199.9" width="9.0" height="8.1" rx="4" fill="url(#activity-bar)"/>
+<path d="M792.0 202.9 v2.1" stroke="#ffffff" stroke-opacity="0.16" stroke-linecap="round"/>
+<rect x="805.6" y="156.5" width="9.0" height="53.5" rx="4" fill="#080d16" opacity="0.8"/>
+<rect x="805.6" y="154.5" width="9.0" height="53.5" rx="4" fill="url(#activity-bar)"/>
+<path d="M806.6 157.5 v47.5" stroke="#ffffff" stroke-opacity="0.16" stroke-linecap="round"/>
+<text x="817.4" y="233" fill="#94a3b8" font-size="9" font-family="sans-serif">Dec</text>
+<rect x="820.2" y="207.0" width="9.0" height="3.0" rx="4" fill="#080d16" opacity="0.8"/>
+<rect x="820.2" y="205.0" width="9.0" height="3.0" rx="4" fill="url(#activity-bar)"/>
+<path d="M821.2 208.0 v0.0" stroke="#ffffff" stroke-opacity="0.16" stroke-linecap="round"/>
 <text x="30" y="262" fill="#64748b" font-size="9" font-family="sans-serif">Less</text>
 <rect x="58" y="253" width="12" height="8" rx="3" fill="#29364b"/>
 <rect x="75" y="253" width="12" height="8" rx="3" fill="#8b5cf6"/>
